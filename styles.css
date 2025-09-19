@@ -1,0 +1,208 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Overall font and background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9faf6;
+  color: #344028;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header styling */
+header {
+  background: #305032; /* deep green for eco feel */
+  color: #e6f2e6;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(48, 80, 50, 0.4);
+}
+
+header h1 {
+  font-size: 2.4em;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+header img {
+  height: 60px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* Navigation style */
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #dcebdc;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #a3c293;
+  border-bottom: 2px solid #a3c293;
+}
+
+/* Main content container */
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: #fff;
+  margin-bottom: 40px;
+  padding: 30px 35px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(50, 80, 40, 0.1);
+}
+
+/* A propos section */
+#apropos h2 {
+  color: #438a4a;
+  font-size: 1.9em;
+  margin-bottom: 15px;
+}
+
+#apropos p {
+  font-size: 1.1em;
+  color: #506b41;
+  line-height: 1.5;
+}
+
+/* Menu section styling */
+#menu h2 {
+  color: #3e6e3e;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #7db57d;
+  padding-bottom: 8px;
+}
+
+#menu img {
+  width: 100%;
+  max-width: 400px;
+  margin: 20px 0 30px 0;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(60, 70, 30, 0.25);
+  display: block;
+}
+
+#menu {
+  color: #475a3a;
+  font-size: 1.15em;
+}
+
+/* Menu item text styling to separate dishes */
+#menu > p, #menu > img {
+  margin-bottom: 35px;
+}
+
+/* Steps in process section */
+#ccm h2 {
+  color: #497a3a;
+  font-size: 1.7em;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #8db679;
+  padding-bottom: 6px;
+}
+
+#ccm h3 {
+  color: #5f7a55;
+  margin-top: 20px;
+}
+
+#ccm p {
+  font-size: 1em;
+  color: #5a6b3d;
+  margin-top: 6px;
+  text-align: justify;
+}
+
+/* Contact section forms styling */
+#contact h2 {
+  color: #386335;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+}
+
+form#contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #405830;
+}
+
+form#contact-form input[type="text"], 
+form#contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 2px solid #a8c28d;
+  font-size: 1em;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+form#contact-form input[type="text"]:focus, 
+form#contact-form textarea:focus {
+  outline: none;
+  border-color: #588f35;
+}
+
+form#contact-form input[type="submit"] {
+  background-color: #4d7f31;
+  color: #eef4e7;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.35s ease;
+}
+
+form#contact-form input[type="submit"]:hover {
+  background-color: #6fa347;
+}
+
+/* Footer styling */
+footer#footer {
+  background-color: #305032;
+  color: #c6d9b8;
+  padding: 25px 40px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 0.95em;
+  margin-top: 40px;
+}
+
+footer#footer a {
+  color: #a4c67b;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+footer#footer a:hover {
+  color: #dfe9d7;
+  text-decoration: underline;
+}
